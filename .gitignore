@@ -1,0 +1,19 @@
+# Sensitive data
+.env
+instances/**/.env
+**/state.json
+
+# Logs
+*.log
+instances/**/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

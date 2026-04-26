@@ -1,0 +1,21 @@
+{
+  "default_settings": {
+    "target_cpa": 20.0,
+    "min_impression_threshold": 1000,
+    "spend_variance_threshold": 0.30,
+    "winner_pause_ratio": 0.20,
+    "others_min_ratio": 0.05
+  },
+  "notifications": {
+    "email_enabled": true,
+    "telegram_enabled": false,
+    "notify_on_pause": true,
+    "notify_on_reset": true
+  },
+  "campaign_overrides": {
+    "EXAMPLE_CAMPAIGN_ID": {
+      "target_cpa": 15.0,
+      "min_impression_threshold": 500
+    }
+  }
+}
